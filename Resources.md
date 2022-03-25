@@ -1,4 +1,7 @@
-Files, game languages, mods and other modding related material.
+Files, game languages, mods and other modding related material.  
+
+If instructions aren't provided and you are not sure what to do then ask in the Harry Potter Modding server and someone will respond to you. 
+https://discord.gg/th3K6Epnug
  
 ## General
 Resources that can be used for general Unreal Engine 1 and 2 modding. 
@@ -32,12 +35,20 @@ Downloads for each game language:
 
 ### Custom
 **Mods**
-
+* DirectX9 HP1 renderer by Metallicafan212 - https://archive.org/details/harry-potter-1-sorcerers-stone-pc-directx9-driver-renderer
+* Improved movement and camera mod by AdamJD - https://www.moddb.com/games/harry-potter-and-the-sorcerers-stone/downloads/hp1-movement-and-camera-improvement
+* Widescreen mod for stock movement by djbff/a-hurst (edited by AdamJD to work on all releases) - https://github.com/metallicafan212/HarryPotterUnrealWiki/tree/master/HP1/Mods/Widescreen%20Mod%20(Stock%20Movement)
+* Widescreen mod by djbff/a-hurst for the improved movement mod (merged and edited by AdamJD to work with the improved movement and camera mod and on all releases) - https://github.com/metallicafan212/HarryPotterUnrealWiki/tree/master/HP1/Mods/Widescreen%20Mod%20(Improved%20Movement)                                                                             
+ 
 **Editors**
+* Metallicafan212's HP1 editor based on the public HP1 headers (legacy and not supported) - https://github.com/metallicafan212/HarryPotterUnrealWiki/blob/master/HP1/Editors/MF_HP1_Ed.7z
+* UnWorld's HP1 editor (legacy and not supported) - https://drive.google.com/file/d/1oPJ0NnbjioqOn_Kf2tYGCMZ20DO-aHMW/view 
 
 **Tools**
+* Han's public HP1 headers, community UCC, HTK and exported HP1 unrealscript - https://archive.org/details/old-unreal-engine-hp1-ss-pc-script-source-headers-precompiled-binaries
 
 ### Misc
+* HP1 PS1 assets extracted by OverSurge https://github.com/OverSurge/PS1-Argonaut-Assets/tree/master/Harry%20Potter%201%20PS1
 
 ## HP2
 Resources for Harry Potter and the Chamber of Secrets.
@@ -69,7 +80,7 @@ Resources for Harry Potter and the Prisoner of Azkaban.
 Resources for Brother Bear, Shrek 2, Shark Tale and Lemony Snicket's A Series of Unfortunate Events.
 ### Games
 
-### Custom
+### Custom  
 **Mods**
 
 **Editors**
