@@ -4,7 +4,7 @@ Files, game languages, mods and other modding related material.
 Resources that can be used for general Unreal Engine 1 and 2 modding. 
 
 ## HP1
-Resources for Harry Potter and the Philosopher's/Sorcerer's Stone 
+Resources for Harry Potter and the Philosopher's/Sorcerer's Stone. 
 ### Games
 To play HP1 on modern Windows operating systems a crack is needed to play the game which can be downloaded from [here](https://archive.org/details/harry-potter-pc-games-no-cd-cracks). 
 
@@ -29,34 +29,55 @@ Downloads for each game language:
 * Chinese (Traditional), https://archive.org/details/harry-potter-and-the-philosophers-stone-game-cht
 * Thai, https://archive.org/details/harry-potter-and-the-philosophers-stone-ibm-pc-thai
 * Korean, https://archive.org/details/harry-potter-and-the-philosophers-stone-hp1-ps-ibm-pc-korean
-### Mods
+
+### Custom
+**Mods**
+
+**Editors**
+
+**Tools**
 
 ### Misc
 
 ## HP2
-Resources for Harry Potter and the Chamber of Secrets
+Resources for Harry Potter and the Chamber of Secrets.
 ### Games
 
-### Mods
+### Custom
+**Mods**
+
+**Editors**
+
+**Tools**
 
 ### Misc
 
 ## HP3
-Resources for Harry Potter and the Prisoner of Azkaban
+Resources for Harry Potter and the Prisoner of Azkaban.
 ### Games
 
-### Mods
+### Custom
+**Mods**
+
+**Editors**
+
+**Tools**
 
 ### Misc
 
 ## Other KW Games
-Resources for Brother Bear, Shrek 2, Shark Tale and Lemony Snicket's A Series of Unfortunate Events
+Resources for Brother Bear, Shrek 2, Shark Tale and Lemony Snicket's A Series of Unfortunate Events.
 ### Games
 
-### Mods
+### Custom
+**Mods**
+
+**Editors**
+
+**Tools**
 
 ### Misc
 
 ## Cool Stuff :)
-Resources for cool things
+Resources for cool things.
 
