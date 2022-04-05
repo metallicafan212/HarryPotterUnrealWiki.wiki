@@ -6,9 +6,9 @@ https://discord.gg/th3K6Epnug
 ## General
 Resources that can be used for general Unreal Engine 1 and Unreal Engine 2 modding. 
 
-* UTPT- Can be used to decompile stripped unrealscript from UE1 games and some early UE2 games but is not 100% accurate (**mainly UE1**)
+* UTPT- Can be used to decompile stripped UnrealScript from UE1 games and some early UE2 games but is not 100% accurate (**mainly UE1**)
   https://www.acordero.org/projects/unreal-tournament-package-tool/
-* UEExplorer- Can be used to decompile stripped unrealscript from most Unreal Engine games but is less accurate than UTPT (**UE1 and UE2**)
+* UEExplorer- Can be used to decompile stripped UnrealScript from most Unreal Engine games but is less accurate than UTPT (**UE1 and UE2**)
   https://eliotvu.com/portfolio/view/21/ue-explorer
 * UEViewer/UModel- A program for viewing and exporting models and other assets from Unreal Engine games (**UE1 and UE2**)  
   https://www.gildor.org/en/projects/umodel
