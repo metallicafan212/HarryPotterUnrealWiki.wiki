@@ -28,7 +28,7 @@ Resources that can be used for general Unreal Engine 1 and Unreal Engine 2 moddi
   https://wiki.beyondunreal.com/
 
 ## HP1
-Resources for Harry Potter and the Philosopher's/Sorcerer's Stone. 
+Resources for Harry Potter and the Philosopher's/Sorcerer's Stone (**UE1**). 
 ### Games
 To play HP1 on modern Windows operating systems a crack is needed to play the game which can be downloaded from [here](https://archive.org/details/harry-potter-pc-games-no-cd-cracks). 
 
@@ -72,7 +72,7 @@ Downloads for each game language:
 * HP1 PS1 assets extracted by OverSurge https://github.com/OverSurge/PS1-Argonaut-Assets/tree/master/Harry%20Potter%201%20PS1
 
 ## HP2
-Resources for Harry Potter and the Chamber of Secrets.
+Resources for Harry Potter and the Chamber of Secrets (**UE1**).
 ### Games
 
 ### Custom
@@ -85,7 +85,7 @@ Resources for Harry Potter and the Chamber of Secrets.
 ### Misc
 
 ## HP3
-Resources for Harry Potter and the Prisoner of Azkaban.
+Resources for Harry Potter and the Prisoner of Azkaban (**UE2**).
 ### Games
 
 ### Custom
@@ -98,7 +98,7 @@ Resources for Harry Potter and the Prisoner of Azkaban.
 ### Misc
 
 ## Other KW Games
-Resources for Brother Bear, Shrek 2, Shark Tale and Lemony Snicket's A Series of Unfortunate Events.
+Resources for Brother Bear (**UE1**), Shrek 2 (**UE2**), Shark Tale (**UE2**) and Lemony Snicket's A Series of Unfortunate Events (**UE2**).
 ### Games
 
 ### Custom  
