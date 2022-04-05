@@ -4,7 +4,28 @@ If instructions aren't provided and you are not sure what to do then ask in the 
 https://discord.gg/th3K6Epnug
  
 ## General
-Resources that can be used for general Unreal Engine 1 and 2 modding. 
+Resources that can be used for general Unreal Engine 1 and Unreal Engine 2 modding. 
+
+* UTPT- Can be used to decompile stripped unrealscript from UE1 games and some early UE2 games but is not 100% accurate (**mainly UE1**)
+  https://www.acordero.org/projects/unreal-tournament-package-tool/
+* UEExplorer- Can be used to decompile stripped unrealscript from most Unreal Engine games but is less accurate than UTPT (**UE1 and UE2**)
+  https://eliotvu.com/portfolio/view/21/ue-explorer
+* UEViewer/UModel- A program for viewing and exporting models and other assets from Unreal Engine games (**UE1 and UE2**)  
+  https://www.gildor.org/en/projects/umodel
+* Dragon UnPACKer- A tool for extracting assets with obscure formats from mainly older games including Unreal Engine games (**UE1 and UE2**)
+  https://www.elberethzone.net/dragon-unpacker.html
+* QuickBMS- Same as Dragon UnPACKer (**UE1 and UE2**)  
+  http://aluigi.altervista.org/quickbms.htm
+* MapScale- A program that takes a map as a t3d file and scales the whole thing (**mainly UE1**)  
+  https://web.archive.org/web/20150410011548/http://mapscale.sidewinder.de.vu/
+* ActorX- A plugin for 3ds Max that can import PSK and PSA files as well as export the modified files (**UE1 and UE2**)   
+  https://www.gildor.org/projects/unactorx
+* T3D Script- A T3D export and import script for 3ds Max made by the Clive Barker's Undying devs which works for most UE1 games (**mainly UE1**) 
+  https://github.com/metallicafan212/HarryPotterUnrealWiki/blob/master/General/undying_t3d_tool.zip
+* BSP Tool- Can be used to identify and fix BSP holes (**mainly UE1**)  
+  https://geocities.ws/yrex/mojunreal/BSPTool.7z
+* BeyondUnreal- A website for general UE1 and UE2 tutorials that covers the basics of mapping, unrealscript and modelling (**UE1 and UE2**) 
+  https://wiki.beyondunreal.com/
 
 ## HP1
 Resources for Harry Potter and the Philosopher's/Sorcerer's Stone. 
