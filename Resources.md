@@ -1,6 +1,6 @@
 Files, game languages, mods and other modding related material.  
 
-If instructions aren't provided and you are not sure what to do then ask in the Harry Potter Modding server and someone will respond to you. 
+If instructions aren't provided and you are not sure what to do then ask in the Harry Potter Modding Discord server and someone will respond to you. 
 https://discord.gg/th3K6Epnug
  
 ## General
