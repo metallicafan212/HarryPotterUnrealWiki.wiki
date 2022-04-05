@@ -24,7 +24,7 @@ Resources that can be used for general Unreal Engine 1 and Unreal Engine 2 moddi
   https://github.com/metallicafan212/HarryPotterUnrealWiki/blob/master/General/undying_t3d_tool.zip
 * BSP Tool- Can be used to identify and fix BSP holes (**mainly UE1**)  
   https://geocities.ws/yrex/mojunreal/BSPTool.7z
-* BeyondUnreal- A website for general UE1 and UE2 tutorials that covers the basics of mapping, unrealscript and modelling (**UE1 and UE2**) 
+* BeyondUnreal- A website for general UE1 and UE2 tutorials that covers the basics of mapping, UnrealScript and modeling (**UE1 and UE2**) 
   https://wiki.beyondunreal.com/
 
 ## HP1
@@ -66,7 +66,7 @@ Downloads for each game language:
 * UnWorld's HP1 editor (legacy and not supported) - https://drive.google.com/file/d/1oPJ0NnbjioqOn_Kf2tYGCMZ20DO-aHMW/view 
 
 **Tools**
-* Han's public HP1 headers, community UCC, HTK and exported HP1 unrealscript - https://archive.org/details/old-unreal-engine-hp1-ss-pc-script-source-headers-precompiled-binaries
+* Han's public HP1 headers, community UCC, HTK and exported HP1 UnrealScript - https://archive.org/details/old-unreal-engine-hp1-ss-pc-script-source-headers-precompiled-binaries
 
 ### Misc
 * HP1 PS1 assets extracted by OverSurge https://github.com/OverSurge/PS1-Argonaut-Assets/tree/master/Harry%20Potter%201%20PS1
