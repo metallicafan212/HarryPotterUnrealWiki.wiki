@@ -72,6 +72,27 @@ Downloads for each game language:
 ## HP2
 Resources for Harry Potter and the Chamber of Secrets (**UE1**).
 ### Games
+To play HP2 on modern Windows operating systems a crack is needed to play the game which can be downloaded from [here](https://archive.org/details/harry-potter-pc-games-no-cd-cracks). 
+
+Downloads for each game language:
+* English (UK), https://archive.org/details/harry-potter-and-the-chamber-of-secrets-windows-pc-uk-harry-potter-2-cos-ibm-pc
+* English (US), https://archive.org/details/harry-potter-and-the-chamber-of-secrets-pc-game-north-american
+* French, https://archive.org/details/harry-potter-et-la-chambre-des-secrets-pc-game-french
+* Spanish, https://archive.org/details/harry-potter-y-la-camara-secreta-pc-game-spanish
+* Portuguese, https://archive.org/details/harry-potter-y-la-camara-secreta-pc-game-spanish (contains a Portuguese version)
+* German, https://archive.org/download/harrypotter-pc-redump/HARRYPOTTER-PC-REDUMP/ (contains a German version under "Europe")
+* Italian, https://archive.org/details/harry-potter-e-la-camera-dei-segreti-windows-pc-game-italian
+* Dutch, https://archive.org/details/harry-potter-en-de-geheime-kamer
+* Polish, https://archive.org/details/hpcos_202105
+* Danish, https://archive.org/details/harry-potter-en-de-geheime-kamer-danish-finnish-pc-game
+* Norwegian, https://archive.org/details/harry-potter-och-hemligheternas-kammare-swedish-norwegian-pc-game
+* Swedish, https://archive.org/details/harry-potter-och-hemligheternas-kammare-swedish-norwegian-pc-game (contains a Swedish version)
+* Finnish, https://archive.org/details/harry-potter-en-de-geheime-kamer-danish-finnish-pc-game (contains a Finnish version)
+* Japanese, https://archive.org/details/harry-potter-to-himitsu-no-heya-pc-game
+* Chinese (Simplified), https://archive.org/details/harry-potter-and-the-chamber-of-secrets-game-chs
+* Chinese (Traditional), https://archive.org/details/harry-potter-and-the-chamber-of-secrets-ibm-pc-taiwanese
+* Thai, https://archive.org/details/harry-potter-and-the-chamber-of-secrets-ibm-pc-thai
+* Korean, https://archive.org/details/harry-potter-and-the-chamber-of-secrets-hp2-cos-ibm-pc-korean
 
 ### Custom
 **Mods**
