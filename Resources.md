@@ -46,10 +46,8 @@ Downloads for each game language:
 * Norwegian, https://archive.org/download/harrypotter-pc-redump/HARRYPOTTER-PC-REDUMP/ (contains a Norwegian version under "Scandinavia") 
 * Swedish, https://archive.org/download/harrypotter-pc-redump/HARRYPOTTER-PC-REDUMP/ (contains a Swedish version under "Scandinavia")
 * Finnish, https://archive.org/download/harrypotter-pc-redump/HARRYPOTTER-PC-REDUMP/ (contains a Finnish version under "Scandinavia")
-* Greek, https://archive.org/details/harry-potter-and-the-philosophers-stone-harry-potter-1-ibm-pc-greek
-* Hebrew, https://archive.org/details/harry-potter-and-the-philosophers-stone-harry-potter-1-ibm-pc-hebrew
 * Japanese, https://archive.org/details/hari-potta-to-kenja-no-ishi-pc-game-digicube-software-series-keep-case-release
-* Chinese (Simple), https://archive.org/details/harry-potter-yu-mofashi-pc-game
+* Chinese (Simplified), https://archive.org/details/harry-potter-yu-mofashi-pc-game
 * Chinese (Traditional), https://archive.org/details/harry-potter-and-the-philosophers-stone-game-cht
 * Thai, https://archive.org/details/harry-potter-and-the-philosophers-stone-ibm-pc-thai
 * Korean, https://archive.org/details/harry-potter-and-the-philosophers-stone-hp1-ps-ibm-pc-korean
