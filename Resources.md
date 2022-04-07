@@ -57,7 +57,7 @@ Downloads for each game language:
 * DirectX9 HP1 renderer by Metallicafan212 - https://archive.org/details/harry-potter-1-sorcerers-stone-pc-directx9-driver-renderer
 * Improved movement and camera mod by AdamJD - https://www.moddb.com/games/harry-potter-and-the-sorcerers-stone/downloads/hp1-movement-and-camera-improvement
 * Widescreen mod for stock movement by djbff/a-hurst (edited by AdamJD to work on all releases) - https://github.com/metallicafan212/HarryPotterUnrealWiki/tree/master/HP1/Mods/Widescreen%20Mod%20(Stock%20Movement)
-* Widescreen mod by djbff/a-hurst for the improved movement mod (merged and edited by AdamJD to work with the improved movement and camera mod and on all releases) - https://github.com/metallicafan212/HarryPotterUnrealWiki/tree/master/HP1/Mods/Widescreen%20Mod%20(Improved%20Movement)                                                                             
+* Widescreen mod by djbff/a-hurst for the improved movement mod (merged and edited by AdamJD to work with the improved movement and camera mod and on all releases) - https://github.com/metallicafan212/HarryPotterUnrealWiki/tree/master/HP1/Mods/Widescreen%20Mod%20(Improved%20Movement)                                                                           
  
 **Editors**
 * Metallicafan212's HP1 editor based on the public HP1 headers (legacy and not supported) - https://github.com/metallicafan212/HarryPotterUnrealWiki/blob/master/HP1/Editors/MF_HP1_Ed.7z
@@ -96,12 +96,26 @@ Downloads for each game language:
 
 ### Custom
 **Mods**
+* DirectX9 HP2 renderer for the stock game by Metallicafan212 - https://www.moddb.com/mods/directx-9-renderer-for-stock-hp2/downloads/1-0-release
+* Scaling patch UnrealScript branch for widescreen menus by Metallicafan212 (needs Metallicafan212's engine to compile it) - https://github.com/metallicafan212/HP2UScriptDecompile/tree/Scaling-Patch
 
 **Editors**
+* Metallicafan212's HP2 editor and engine - https://docs.google.com/document/d/1b_AsvqQtcTTLohgOdXqTHbC-oK6-KsD5ZeBuX4Usw2A
+* UnWorld's HP2 editor (legacy and not supported) - https://drive.google.com/file/d/1sdRnkHVIDLnm5loLOLRq5bawr9pZDRts/view
 
 **Tools**
+* Decompiled and working retail UnrealScript of stripped KW packages by AdamJD and Metallicafan212 (needs Metallicafan212's engine to compile them) https://github.com/metallicafan212/HP2UScriptDecompile
+* Stock compatible UCC and HGame edited by AdamJD (not supported) - https://archive.org/details/harry-potter-2-cos-ibm-pc-game-stock-compatible-ucc-hgame
+* TGA file viewer for Windows Explorer, can also be used to import TGA files into Metallicafan212's HP2 editor - https://github.com/metallicafan212/HarryPotterUnrealWiki/blob/master/HP2/Tools/PnmWicImageCodecSetup.msi
 
 ### Misc
+* HP2 PC prototype with assets and source code, all files are dated September 6th 2002 which predates the retail game by about 5 weeks - https://drive.google.com/file/d/1_bA0KR8XE2c93SQmwqTwkC8KHAQ2xeDZ/view
+* Public issue tracker for Metallicafan212's editor and engine - https://github.com/metallicafan212/M212-Editor-Issue-Tracker/issues
+* The English (UK) AllDialog file extracted - https://drive.google.com/file/d/1bhU96xejxYDSsGEOk3Su2_aiv77mjiwv/view 
+* The Spanish AllDialog file extracted - https://drive.google.com/file/d/1uEIqB0hH4Ia78ysuG9flMRX4NF1Pb7_y/view 
+* The Polish AllDialog file extracted - https://drive.google.com/file/d/1vW5PTgSlQWcTrGTf8zCloBsqS9wmCSzO/view 
+* The Japanese AllDialog file extracted - https://drive.google.com/file/d/15uM7vvOr9rBoj7uHqmO5sHPVfGoVumb1/view
+* HP2 GameCube audio assets extracted by Andrew Baldwin - https://archive.org/details/harry-potter-and-the-chamber-of-secrets-hp2-cos-gamecube-audio-assets 
 
 ## HP3
 Resources for Harry Potter and the Prisoner of Azkaban (**UE2**).
