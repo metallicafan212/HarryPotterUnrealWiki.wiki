@@ -154,6 +154,25 @@ Downloads for each game language:
 ## Other KW Games
 Resources for Brother Bear (**UE1**), Shrek 2 (**UE2**), Shark Tale (**UE2**) and Lemony Snicket's A Series of Unfortunate Events (**UE2**).
 ### Games
+Downloads for each game language:
+
+**Brother Bear**
+* English (UK), https://archive.org/details/brother-bear-pc-uk
+* English (US), https://archive.org/details/Disneys_Brother_Bear_Disney_2003
+* Spanish, https://archive.org/details/BrotherBearSpain 
+* Polish, https://archive.org/details/brother-bear-pl-moj-brat-niedzwiedz-pl.w 
+
+**Shrek 2**
+* English (UK), https://archive.org/details/shrek-2-pc-uk
+* English (US), https://archive.org/details/shrek2thegamepc
+
+**Shark Tale**
+* English (UK), https://archive.org/details/shark-tale-pc-uk
+* English (US), https://archive.org/details/shark-tale/
+
+**Lemony Snicket's A Series of Unfortunate Events**
+* English (UK), https://archive.org/details/lemony-snicket-pc-uk
+* English (US), https://archive.org/details/lemony-snicket
 
 ### Custom  
 **Mods**
@@ -163,6 +182,7 @@ Resources for Brother Bear (**UE1**), Shrek 2 (**UE2**), Shark Tale (**UE2**) an
 **Tools**
 
 ### Misc
+* Lemony Snicket's A Series of Unfortunate Events Demo - https://archive.org/details/LemonySnicketASeriesOfUnfortunateEvents
 
 ## Cool Stuff :)
 Resources for cool things.
