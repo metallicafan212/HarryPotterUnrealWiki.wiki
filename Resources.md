@@ -67,6 +67,7 @@ Downloads for each game language:
 * Han's public HP1 headers, community UCC, HTK and exported HP1 UnrealScript - https://archive.org/details/old-unreal-engine-hp1-ss-pc-script-source-headers-precompiled-binaries
 
 ### Misc
+* HP1 Demo - https://archive.org/details/harry-potter-game-demos-patches-pc-mac
 * HP1 PS1 assets extracted by OverSurge https://github.com/OverSurge/PS1-Argonaut-Assets/tree/master/Harry%20Potter%201%20PS1
 
 ## HP2
@@ -110,6 +111,8 @@ Downloads for each game language:
 
 ### Misc
 * HP2 PC prototype with assets and source code, all files are dated September 6th 2002 which predates the retail game by about 5 weeks - https://drive.google.com/file/d/1_bA0KR8XE2c93SQmwqTwkC8KHAQ2xeDZ/view
+* HP2 Demo 1 - https://archive.org/details/harry-potter-game-demos-patches-pc-mac
+* HP2 Demo 2 - https://archive.org/details/harry-potter-game-demos-patches-pc-mac
 * Public issue tracker for Metallicafan212's editor and engine - https://github.com/metallicafan212/M212-Editor-Issue-Tracker/issues
 * The English (UK) AllDialog file extracted - https://drive.google.com/file/d/1bhU96xejxYDSsGEOk3Su2_aiv77mjiwv/view 
 * The Spanish AllDialog file extracted - https://drive.google.com/file/d/1uEIqB0hH4Ia78ysuG9flMRX4NF1Pb7_y/view 
