@@ -107,7 +107,7 @@ Downloads for each game language:
 **Tools**
 * Decompiled and working retail UnrealScript of stripped KW packages by AdamJD and Metallicafan212 (needs Metallicafan212's engine to compile them) https://github.com/metallicafan212/HP2UScriptDecompile
 * Stock compatible UCC and HGame edited by AdamJD (not supported) - https://archive.org/details/harry-potter-2-cos-ibm-pc-game-stock-compatible-ucc-hgame
-* TGA file viewer for Windows Explorer, can also be used to import TGA files into Metallicafan212's HP2 editor - https://github.com/metallicafan212/HarryPotterUnrealWiki/blob/master/HP2/Tools/PnmWicImageCodecSetup.msi
+* TGA file viewer for Windows Explorer, can also be used to import TGA files into Metallicafan212's editor - https://github.com/metallicafan212/HarryPotterUnrealWiki/blob/master/HP2/Tools/PnmWicImageCodecSetup.msi
 
 ### Misc
 * HP2 PC prototype with assets and source code, all files are dated September 6th 2002 which predates the retail game by about 5 weeks - https://drive.google.com/file/d/1_bA0KR8XE2c93SQmwqTwkC8KHAQ2xeDZ/view
@@ -123,15 +123,33 @@ Downloads for each game language:
 ## HP3
 Resources for Harry Potter and the Prisoner of Azkaban (**UE2**).
 ### Games
+To play HP3 on modern Windows operating systems a crack is needed to play the game which can be downloaded from [here](https://archive.org/details/harry-potter-pc-games-no-cd-cracks). 
+
+Downloads for each game language:
+* English (UK), https://archive.org/details/harry-potter-collection-includes-three-complete-harry-potter-games-years-1-3-uk-boxset (just HP3 can be installed)
+* English (US), https://archive.org/details/harry-potter-and-the-prisoner-of-azkaban-windows-pc-game
+* French, https://archive.org/details/harry-potter-e-il-prigioniero-di-azkaban-windows-pc-game-italian (contains a French version)
+* Spanish, https://archive.org/details/harry-potter-y-el-prisionero-de-azkaban-pc-game-spanish
+* Portuguese, https://archive.org/details/harrypotter-prisioneiroazkaban-portugal-pc
+* German, https://archive.org/details/harry-potter-e-il-prigioniero-di-azkaban-windows-pc-game-italian (contains a German version)
+* Italian, https://archive.org/details/harry-potter-e-il-prigioniero-di-azkaban-windows-pc-game-italian
+* Dutch, https://archive.org/details/harry-potter-en-de-gevangene-van-azkaban
+* Polish, https://archive.org/details/hppo-a
+* Danish, https://archive.org/details/ea-classics-harry-potter-and-the-prisoner-of-azkaban-ibm-pc-danish
+* Norwegian, https://archive.org/details/ea-classics-harry-potter-and-the-prisoner-of-azkaban-ibm-pc-danish (contains a Norwegian version)
+* Swedish, https://archive.org/details/harry-potter-en-de-gevangene-van-azkaban (contains a Swedish version)
+* Japanese, https://archive.org/details/hari-potta-to-azkaban-no-shuujin-pc-game
 
 ### Custom
 **Mods**
 
 **Editors**
+* UnWorld's HP3 editor (not supported) - https://drive.google.com/file/d/13dEQGu0s5jW14Xh6BYDI1cDQ5baeFG6h/view  
 
 **Tools**
 
 ### Misc
+* All HP3 sounds extracted - https://drive.google.com/file/d/1K0AWBrsmQ1F6Cq7wbt4-Q-EfREi9Gf9-/view
 
 ## Other KW Games
 Resources for Brother Bear (**UE1**), Shrek 2 (**UE2**), Shark Tale (**UE2**) and Lemony Snicket's A Series of Unfortunate Events (**UE2**).
