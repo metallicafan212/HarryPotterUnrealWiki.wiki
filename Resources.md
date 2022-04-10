@@ -187,3 +187,14 @@ Downloads for each game language:
 ## Cool Stuff :)
 Resources for cool things.
 
+* UK boxset of the first three Harry Potter PC games - https://archive.org/details/harry-potter-collection-includes-three-complete-harry-potter-games-years-1-3-uk-boxset
+* Box art variants of various Harry Potter games (mainly PC) - https://archive.org/details/harry-potter-games-box-art-release-variants-ibm-pc-macintosh
+* Conversations with KnowWonder/Amaze Entertainment developers and EA executives about the Harry Potter PC games - https://archive.org/details/talking-with-harry-potter-game-developers
+* HP2 PC design documents - https://archive.org/details/harry-potter-2-chamber-of-secrets-design-documents-amaze-entertainment-2002
+* Press and marketing assets for the Harry Potter games (HP1 and HP2) -https://archive.org/details/harry-potter-press-kits/ApprovedPotterArtRedumpid68023/redump-id-68023
+* Nightmares in the Sky by Stephen King, has a lot of images developers used as inspiration to create textures for the Harry Potter games - http://allking.club/other/Nightmares%20in%20the%20Sky%20Gargoyles%20and%20Grotesques.pdf
+* A tool that helps extract and align photos, is especially useful for the Nightmares in the Sky photos - http://renderhjs.net/shoebox/textureRipper.htm
+* HP1 PC E3 footage - https://www.youtube.com/watch?v=iIZazy39sTo   
+* HP2 PC E3 footage - https://www.youtube.com/watch?v=No1stQ4f8Bc
+* Show and tell of a HP2 Gamecube prototype with one of the developers - https://www.youtube.com/watch?v=Ab3tXMMM6-w
+* Interview with a HP1 PS1 developer - https://www.youtube.com/watch?v=GeuJuuNKva8
