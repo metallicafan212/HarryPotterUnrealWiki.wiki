@@ -83,7 +83,7 @@ The Harry Potter games also have specific debug hotkeys, these hotkeys are:
 * `Page/Pg Down` - Slows down the game
 
 **HP3**
-* `F2` - Toggles a debug menu with a variety of options
+* `F2` - Shows a debug menu with a variety of options. Press `Esc` to hide the debug menu.
 * `Pause` - Toggles pausing the game
 
 ## Friends of Harry Potter Modding
