@@ -8,8 +8,9 @@ These following shortcut commands go at the end of the target bar of a shortcut,
 * `-window/-windowed`: Starts the game in windowed mode instead of fullscreen, only `-windowed` works for UE2 games. 
 * `-nofrontend`: Bypasses the front end and menus for certain games.
 * `mapname.unr`: Loads the specified map straight away
+* `-log`: Shows the log window 
 
-## Debug and Savestate Hotkeys
+## Debug Mode and Savestate Hotkeys
 The `User.ini` file can be used to add debug and savestate hotkeys which can be used for convenience when modding or even for casual use.   
 Add the following hotkeys to a key of your choice in `User.ini` for HP1, HP2 and HP3:
 
@@ -41,7 +42,7 @@ To load- `loadgame X`
 To save- `savegame X00`  
 To load- `loadgame X00`
 
-## Commands
+## Debug Commands and Hotkeys
 Debug commands can be used in the Unreal Engine games. This section will cover useful general UE1 and UE2 commands that work in the stock Harry Potter games.  
 For the Harry Potter games debug mode needs to be turned on to use them. Debug mode can be turned on by using the methods above. For HP1 and HP2 it can also be turned on by setting `bDebugMode` to true under `HPBase.baseConsole` in `HP.ini` (HP1) or under `HGame.baseConsole` in `Game.ini` (HP2).  
 
