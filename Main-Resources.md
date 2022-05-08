@@ -192,8 +192,8 @@ Resources for cool things.
 * Conversations with KnowWonder/Amaze Entertainment developers and EA executives about the Harry Potter PC games - https://archive.org/details/talking-with-harry-potter-game-developers
 * HP2 PC design documents - https://archive.org/details/harry-potter-2-chamber-of-secrets-design-documents-amaze-entertainment-2002
 * Press and marketing assets for the Harry Potter games (HP1 and HP2) -https://archive.org/details/harry-potter-press-kits/ApprovedPotterArtRedumpid68023/redump-id-68023
-* Nightmares in the Sky by Stephen King, has a lot of images developers used as inspiration to create textures for the Harry Potter games - http://allking.club/other/Nightmares%20in%20the%20Sky%20Gargoyles%20and%20Grotesques.pdf
-* A tool that helps extract and align photos, is especially useful for the Nightmares in the Sky photos - http://renderhjs.net/shoebox/textureRipper.htm
+* Nightmares in the Sky by Stephen King - has a lot of commonly sampled images that the developers used directly to create textures for the Harry Potter games, along with many other games such as Doom - http://allking.club/other/Nightmares%20in%20the%20Sky%20Gargoyles%20and%20Grotesques.pdf
+* Shoebox - A tool that is quite useful for aligning photographs for use as textures or sprites, with some extra goodies in there. Useful for making textures from photo sources such as Nightmares in the Sky - http://renderhjs.net/shoebox/textureRipper.htm
 * HP1 PC E3 footage - https://www.youtube.com/watch?v=iIZazy39sTo   
 * HP2 PC E3 footage - https://www.youtube.com/watch?v=No1stQ4f8Bc
 * Show and tell of a HP2 Gamecube prototype with one of the developers - https://www.youtube.com/watch?v=Ab3tXMMM6-w
