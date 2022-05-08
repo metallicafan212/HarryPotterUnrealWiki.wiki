@@ -1,8 +1,6 @@
 Welcome to HarryPotterUnrealWiki! This is a wiki for both general and Harry Potter Unreal Engine modding information and resources.  
 The Harry Potter Modding Discord server- https://discord.gg/th3K6Epnug
 
-there's gonna be more stuff here I promise c:
-
 ## Helpful Shortcut Commands
 These following shortcut commands go at the end of the target bar of a shortcut, you can have one or multiple shortcuts commands.
 * `-window/-windowed`: Starts the game in windowed mode instead of fullscreen, only `-windowed` works for UE2 games. 
