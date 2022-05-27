@@ -1,0 +1,1 @@
+WIP documentation for discovered texture sources
