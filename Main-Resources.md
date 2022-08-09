@@ -54,7 +54,7 @@ Downloads for each game language:
 
 ### Custom
 **Mods**
-* DirectX9 HP1 renderer by Metallicafan212 - https://archive.org/details/harry-potter-1-sorcerers-stone-pc-directx9-driver-renderer
+* DirectX9 HP1 renderer by Metallicafan212 - https://archive.org/details/hp-1-ss-ibm-pc-direct-x-9-driver
 * Improved movement and camera mod by AdamJD - https://www.moddb.com/games/harry-potter-and-the-sorcerers-stone/downloads/hp1-movement-and-camera-improvement
 * Widescreen mod for stock movement by djbff/a-hurst (edited by AdamJD to work on all releases) - https://github.com/metallicafan212/HarryPotterUnrealWiki/tree/master/HP1/Mods/Widescreen%20Mod%20(Stock%20Movement)
 * Widescreen mod by djbff/a-hurst for the improved movement mod (merged and edited by AdamJD to work with the improved movement and camera mod and on all releases) - https://github.com/metallicafan212/HarryPotterUnrealWiki/tree/master/HP1/Mods/Widescreen%20Mod%20(Improved%20Movement)                                                                           
