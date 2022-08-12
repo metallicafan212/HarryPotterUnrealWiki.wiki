@@ -76,7 +76,7 @@ Resources for Harry Potter and the Chamber of Secrets (**UE1**).
 To play HP2 on modern Windows operating systems a crack is needed to play the game which can be downloaded from [here](https://archive.org/details/harry-potter-pc-games-no-cd-cracks). 
 
 Downloads for each game language:
-* English (UK), https://archive.org/details/harry-potter-and-the-chamber-of-secrets-windows-pc-uk-harry-potter-2-cos-ibm-pc
+* English (UK), https://archive.org/details/harry-potter-and-the-chamber-of-secrets-windows-pc-uk-ibm-pc-game
 * English (US), https://archive.org/details/harry-potter-and-the-chamber-of-secrets-pc-game-north-american
 * French, https://archive.org/details/harry-potter-et-la-chambre-des-secrets-pc-game-french
 * Spanish, https://archive.org/details/harry-potter-y-la-camara-secreta-pc-game-spanish
