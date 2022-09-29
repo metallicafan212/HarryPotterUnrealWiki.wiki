@@ -45,9 +45,9 @@ Debug commands can be used in the Unreal Engine games. This section will cover u
 For the Harry Potter games debug mode needs to be turned on to use them. Debug mode can be turned on by using the methods above. For HP1 and HP2 it can also be turned on by setting `bDebugMode` to true under `HPBase.baseConsole` in `HP.ini` (HP1) or under `HGame.baseConsole` in `Game.ini` (HP2).  
 
 ### Console/Command Line Commands  
-The HP1, HP2 and HP3 consoles can be toggled on/off by using the `'` key. The HP1 and HP3 command lines can be toggled on/off by using the `Tab` key.  
+The HP1, HP2 and HP3 consoles can be toggled on/off by using the `~` key or `'` key depending on your keyboard type. The HP1 and HP3 command lines can be toggled on/off by using the `Tab` key.  
 
-* `rmode X` - Renders a level in a specific mode. Replace `X` with one of the following numbers; 1 (wireframe mode), 5 (dynamic light mode), 6 (textured mode), 7 (lighting mode, HP3 only). The default `rmode` is 5.  
+* `rmode X` - Renders a level in a specific mode. Replace `X` with one of the following numbers; `1` (wireframe mode), `5` (dynamic light mode), `6` (textured mode), `7` (lighting mode, HP3 only). The default `rmode` is `5`.  
 * `showall`- Unhide all actors.
 * `showbounds 1` - Displays bounds and collision of actors (HP1). Displays just bounds of actors (HP2). Use `showbounds` to turn off.  
 * `showcoll 1` - Displays collision of actors (HP2 only). Use `showcoll` to turn off.
