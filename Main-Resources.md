@@ -1,4 +1,4 @@
-Files, game languages, mods and other modding related material.  
+Game languages, mods and other modding related material.  
 
 If instructions aren't provided and you are not sure what to do then ask in the Harry Potter Modding Discord server and someone will respond to you. 
 https://discord.gg/th3K6Epnug
@@ -26,7 +26,7 @@ Resources that can be used for general Unreal Engine 1 and Unreal Engine 2 moddi
   https://geocities.ws/yrex/mojunreal/BSPTool.7z
 * BeyondUnreal- A website for general UE1 and UE2 tutorials that covers the basics of mapping, UnrealScript and modeling (**UE1 and UE2**) 
   https://wiki.beyondunreal.com/
-* Smeer Kat Unreal Editor Tutorials- YouTube playlist that explains how to use the Unreal Editor for UT99 but applies to most UE1 games (**mainly UE1**) 
+* Smeer Kat Unreal Editor Tutorials- A YouTube playlist that explains how to use the Unreal Editor for UT99 but applies to most UE1 games (**mainly UE1**) 
   https://www.youtube.com/watch?v=YAZ9Wmg4tYo&list=PLsHIUYkkz0G6CL8sBXw7D6sAEpNhw0gjE
 
 ## HP1
@@ -194,8 +194,8 @@ Resources for cool things.
 * Conversations with KnowWonder/Amaze Entertainment developers and EA executives about the Harry Potter PC games - https://archive.org/details/talking-with-harry-potter-game-developers
 * HP2 PC design documents - https://archive.org/details/harry-potter-2-chamber-of-secrets-design-documents-amaze-entertainment-2002
 * Press and marketing assets for the Harry Potter games (HP1 and HP2) -https://archive.org/details/harry-potter-press-kits/ApprovedPotterArtRedumpid68023/redump-id-68023
-* Nightmares in the Sky by Stephen King - has a lot of commonly sampled images that the developers used directly to create textures for the Harry Potter games, along with many other games such as Doom - http://allking.club/other/Nightmares%20in%20the%20Sky%20Gargoyles%20and%20Grotesques.pdf
-* Shoebox - A tool that is quite useful for aligning photographs for use as textures or sprites, with some extra goodies in there. Useful for making textures from photo sources such as Nightmares in the Sky - http://renderhjs.net/shoebox/textureRipper.htm
+* Nightmares in the Sky by Stephen King - Has a lot of commonly sampled images that the developers used directly to create textures for the Harry Potter games along with many other games such as Doom - http://allking.club/other/Nightmares%20in%20the%20Sky%20Gargoyles%20and%20Grotesques.pdf
+* Shoebox - A tool that is quite useful for aligning photographs for use as textures or sprites with some extra goodies in there. Useful for making textures from photo sources such as Nightmares in the Sky - http://renderhjs.net/shoebox/textureRipper.htm
 * HP1 PC E3 footage - https://www.youtube.com/watch?v=iIZazy39sTo   
 * HP2 PC E3 footage - https://www.youtube.com/watch?v=No1stQ4f8Bc
 * Interview with a developer that worked on the HP1, HP2 and HP3 PC games (Part 1) - https://www.youtube.com/watch?v=f-A2XlJsC84
