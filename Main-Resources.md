@@ -26,7 +26,7 @@ Resources that can be used for general Unreal Engine 1 and Unreal Engine 2 moddi
   https://geocities.ws/yrex/mojunreal/BSPTool.7z
 * BeyondUnreal- A website for general UE1 and UE2 tutorials that covers the basics of mapping, UnrealScript and modeling (**UE1 and UE2**) 
   https://wiki.beyondunreal.com/
-* Smeer Kat Unreal Editor Tutorials- A YouTube playlist that explains how to use the Unreal Editor for UT99 but applies to most UE1 games (**mainly UE1**) 
+* Smeer Kat Unreal Editor Tutorials- YouTube playlist that explains how to use the Unreal Editor for UT99 but applies to most UE1 games (**mainly UE1**) 
   https://www.youtube.com/watch?v=YAZ9Wmg4tYo&list=PLsHIUYkkz0G6CL8sBXw7D6sAEpNhw0gjE
 
 ## HP1
