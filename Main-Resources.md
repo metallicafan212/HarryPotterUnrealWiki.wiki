@@ -26,6 +26,8 @@ Resources that can be used for general Unreal Engine 1 and Unreal Engine 2 moddi
   https://geocities.ws/yrex/mojunreal/BSPTool.7z
 * BeyondUnreal- A website for general UE1 and UE2 tutorials that covers the basics of mapping, UnrealScript and modeling (**UE1 and UE2**) 
   https://wiki.beyondunreal.com/
+* Smeer Kat Unreal Editor Tutorials- A YouTube playlist that explains how to use the Unreal Editor for UT99 but applies to most UE1 games (**mainly UE1**) 
+  https://www.youtube.com/watch?v=YAZ9Wmg4tYo&list=PLsHIUYkkz0G6CL8sBXw7D6sAEpNhw0gjE
 
 ## HP1
 Resources for Harry Potter and the Philosopher's/Sorcerer's Stone (**UE1**). 
@@ -126,7 +128,7 @@ Resources for Harry Potter and the Prisoner of Azkaban (**UE2**).
 To play HP3 on modern Windows operating systems a crack is needed to play the game which can be downloaded from [here](https://archive.org/details/harry-potter-pc-games-no-cd-cracks). 
 
 Downloads for each game language:
-* English (UK), https://archive.org/details/harry-potter-collection-includes-three-complete-harry-potter-games-years-1-3-uk-boxset (just HP3 can be installed)
+* English (UK), https://archive.org/details/harry-potter-and-the-prisoner-of-azkaban-uk
 * English (US), https://archive.org/details/harry-potter-and-the-prisoner-of-azkaban-windows-pc-game
 * French, https://archive.org/details/harry-potter-e-il-prigioniero-di-azkaban-windows-pc-game-italian (contains a French version)
 * Spanish, https://archive.org/details/harry-potter-y-el-prisionero-de-azkaban-pc-game-spanish
@@ -196,5 +198,8 @@ Resources for cool things.
 * Shoebox - A tool that is quite useful for aligning photographs for use as textures or sprites, with some extra goodies in there. Useful for making textures from photo sources such as Nightmares in the Sky - http://renderhjs.net/shoebox/textureRipper.htm
 * HP1 PC E3 footage - https://www.youtube.com/watch?v=iIZazy39sTo   
 * HP2 PC E3 footage - https://www.youtube.com/watch?v=No1stQ4f8Bc
+* Interview with a developer that worked on the HP1, HP2 and HP3 PC games (Part 1) - https://www.youtube.com/watch?v=f-A2XlJsC84
+* Interview with a developer that worked on the HP1, HP2 and HP3 PC games (Part 2) - https://www.youtube.com/watch?v=P9-AeB3xaO0
+* Interview with an artist that worked on the HP1 and HP2 PC games - https://www.youtube.com/watch?v=lmcFg3kNHLo
 * Show and tell of a HP2 Gamecube prototype with one of the developers - https://www.youtube.com/watch?v=Ab3tXMMM6-w
 * Interview with a HP1 PS1 developer - https://www.youtube.com/watch?v=GeuJuuNKva8
