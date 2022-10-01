@@ -22,6 +22,7 @@ Versions of the KW PC games that were not official releases.
 Other Harry Potter PC games and some non Harry Potter PC games. 
 
 ### Harry Potter Games
+* LEGO Creator: Harry Potter (English US) - https://archive.org/details/lego-creator-harry-potter-pc-game
 * Quidditch World Cup Cracked (Japanese) - https://drive.google.com/file/d/1EeEcjdd9eI2rOet2ZEIq-BSHDBCFGT1R/view 
  
 ### Non Harry Potter Games
@@ -52,15 +53,33 @@ work. . .This mod intends to enrich and expand the original game story and feel 
 ## More General Resources
 Some more resources for general Unreal Engine modding.
 
+* OpenAL EAX Extension - Can be used to emulate EAX without hardware support by converting it to EFX (**mainly UE2**) https://github.com/bibendovsky/eaxefx
+* UnDrew's UPackageRenameTool - A tool that helps rename package references in other Unreal packages. Was made for UE3 but also works for the earlier Unreal Engines (**UE1 and UE2**) https://github.com/Un-Drew/UPackageRenameTool
+* RADTools 2003 - A bunch of tools for making Bink audio/videos. These tools can also analyse Bink files and convert Bink to a different format (**mainly UE2**) https://archive.org/details/radtools-1.5y-2003
+
 
 ## More Harry Potter Specific Resources
 Some more resources for Harry Potter modding.
+
+* UnWorld's editor tutorials (UnWorld's editors are now mostly legacy and not supported but the videos still mostly apply for Metallicafan212's editor and engine) - https://www.youtube.com/watch?v=_7u1vFg2lAE&list=PLZd0-S5kX5ONbsbFJRsuBbEgbIuFd8-1y
+* MaxG UnrealScript tutorial (Part 1) - https://www.youtube.com/watch?v=Ycgi3QittIM
+* MaxG UnrealScript tutorial (Part 2) - https://www.youtube.com/watch?v=tLJQ7dtYbPk
+* Spectral's QWC QuidditchArchiveTool - https://github.com/SpectralPlatypus/QuidditchArchiveTool
 
 
 ## More Cool Stuff :)
 Some more resources for cool things.
 
+* English translation of the book Behind the Scenes Of Harry Potter Video Games - https://archive.org/stream/dans-les-coulisses-des-jeux-video-harry-potter-book/Dans%20les%20coulisses%20des%20Jeux%20Vid%C3%A9o%20Harry%20Potter_djvu.txt
+* Prototypes of Quidditch World Cup PS2 - https://archive.org/details/harry-potter-quidditch-world-cup-playstation-2-ps2-prototypes
+* Duke Nukem Forever (2001 prototype and source code) - https://archive.org/details/duke.-nukem.-forever.-2001-x-0r-jmp
+* Deus Ex speedup fix by Metallicafan212 and Omega - https://steamcommunity.com/sharedfiles/filedetails/?id=2048525175
+
 
 ## Useful Places
 Helpful places to find more mods and resources. 
+
+* Account of Harry Potter Games Archive Project - https://archive.org/details/@harry_potter_archive
+* Mod DB - https://www.moddb.com/
+* HP-Games.net - https://hp-games.net/
 
