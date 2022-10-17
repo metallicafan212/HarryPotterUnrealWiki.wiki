@@ -78,8 +78,8 @@ Some more resources for cool things.
 ## Console Resources
 General and Harry Potter specific console resources.
 
+* Pixel's Harry Potter model and texture exporter. From Pixel, "This will convert the .geo files to .obj files that can be opened in Blender! It's not the final Blender plugin but it's at least something while I work on the full version. Also, it only works with the Xbox version currently and only with files that don't have a .gdt file with the same name. It's a work-in-progress though, so hopefully it will support all files and platform in the future! It can be used like this: ``python3 geo2obj.py "./path/to/game/example.geo" "./path/to/textures/" "./path/to/output/"``. It will create .obj and .mtl files in the output folder specified and also copy the textures that are used from the texture folder to the output folder. It currently doesn't read in the textures via the code but instead from a folder that has all the textures pre-extracted" - https://github.com/metallicafan212/HarryPotterUnrealWiki/tree/master/Other/Console%20Model%20and%20Texture%20Exporter
 * Noesis Plugins (for models and textures) - https://github.com/leeao/Noesis-Plugins 
-
 
 ## Useful Places
 Helpful places to find more mods and resources. 
