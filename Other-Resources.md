@@ -75,6 +75,11 @@ Some more resources for cool things.
 * Duke Nukem Forever (2001 prototype and source code) - https://archive.org/details/duke.-nukem.-forever.-2001-x-0r-jmp
 * Deus Ex speedup fix by Metallicafan212 and Omega - https://steamcommunity.com/sharedfiles/filedetails/?id=2048525175
 
+## Console Resources
+General and Harry Potter specific console resources.
+
+* Noesis Plugins (for models and textures) - https://github.com/leeao/Noesis-Plugins 
+
 
 ## Useful Places
 Helpful places to find more mods and resources. 
