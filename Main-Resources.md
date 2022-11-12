@@ -198,6 +198,7 @@ Resources for cool things.
 * Shoebox - A tool that is quite useful for aligning photographs for use as textures or sprites with some extra goodies in there. Useful for making textures from photo sources such as Nightmares in the Sky - http://renderhjs.net/shoebox/textureRipper.htm
 * HP1 PC E3 footage - https://www.youtube.com/watch?v=iIZazy39sTo   
 * HP2 PC E3 footage - https://www.youtube.com/watch?v=No1stQ4f8Bc
+* Interview with two HP2 PC developers - https://www.youtube.com/watch?v=0w7lbizbPUQ 
 * Interview with a developer that worked on the HP1, HP2 and HP3 PC games (Part 1) - https://www.youtube.com/watch?v=f-A2XlJsC84
 * Interview with a developer that worked on the HP1, HP2 and HP3 PC games (Part 2) - https://www.youtube.com/watch?v=P9-AeB3xaO0
 * Interview with an artist that worked on the HP1 and HP2 PC games - https://www.youtube.com/watch?v=lmcFg3kNHLo
