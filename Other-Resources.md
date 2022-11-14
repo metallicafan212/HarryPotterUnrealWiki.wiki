@@ -71,6 +71,7 @@ Some more resources for Harry Potter modding.
 Some more resources for cool things.
 
 * English translation of the book Dans les coulisses des jeux video Harry Potter (The Behind the Scenes of Harry Potter Video Games) - https://archive.org/stream/dans-les-coulisses-des-jeux-video-harry-potter-book/Dans%20les%20coulisses%20des%20Jeux%20Vid%C3%A9o%20Harry%20Potter_djvu.txt
+* Two HP2 PC developers react to speedrun strats - https://www.youtube.com/watch?v=C_WiLsZ3mbI 
 * Prototypes of Quidditch World Cup PS2 - https://archive.org/details/harry-potter-quidditch-world-cup-playstation-2-ps2-prototypes
 * Duke Nukem Forever (2001 prototype and source code) - https://archive.org/details/duke.-nukem.-forever.-2001-x-0r-jmp
 * Deus Ex speedup fix by Metallicafan212 and Omega - https://steamcommunity.com/sharedfiles/filedetails/?id=2048525175
