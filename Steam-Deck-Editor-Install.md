@@ -10,7 +10,7 @@ The new Editor/Engine has partial support for the steam deck, but you have to in
 * Engine setup file (download from the google docs page)
 * **(OPTIONAL)** A steam deck dock, a mouse, and a keyboard (this guide can be done just with the trackbar, I did it. KB/Mouse is just easier)
 
-# Setting Proton Tricks up
+## Setting Proton Tricks up
 To do this, you will need to be in desktop mode. From the normal steam deck page, hold the physical power button down
 You will get a dialog box like this: (PUT IN POWER DISPLAY SCREENSHOT)
 
