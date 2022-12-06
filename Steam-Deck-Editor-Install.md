@@ -143,6 +143,17 @@ Once set, hit play, use the touchscreen to hit new game and a slot, and the game
 ![image](https://user-images.githubusercontent.com/5996243/205794865-c40fe7d0-6107-404e-8960-d5c4acd70955.png)
 ![image](https://user-images.githubusercontent.com/5996243/205794896-652fa554-8019-4968-a32a-72db45dddfe6.png)
 
+# Forcing the game to run in a specific resolution while docked
+You must do this BEFORE starting the game for the first time (the front end app doesn't count as a game start). Otherwise, the game will default to the steam decks resolution and you will have to do setres 1920x1080 in the console.
+
+Hit properties on the game listing.
+![image](https://user-images.githubusercontent.com/5996243/205796864-054c8ed7-795a-4c77-a7d0-a83b92a42cf7.png)
+![image](https://user-images.githubusercontent.com/5996243/205796907-df607e79-69e2-49ad-8a12-67e12548c648.png)
+
+Scroll down and set your resolution here.
+![image](https://user-images.githubusercontent.com/5996243/205796962-8b69daec-a21d-42eb-867f-317073a91199.png)
+
+
 # Uncapping the FPS for better input
 Press the ... button on the right of the deck.
 
