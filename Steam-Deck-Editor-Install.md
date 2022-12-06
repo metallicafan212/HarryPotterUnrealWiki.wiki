@@ -144,7 +144,7 @@ Once set, hit play, use the touchscreen to hit new game and a slot, and the game
 ![image](https://user-images.githubusercontent.com/5996243/205794896-652fa554-8019-4968-a32a-72db45dddfe6.png)
 
 # Forcing the game to run in a specific resolution while docked
-You must do this BEFORE starting the game for the first time (the front end app doesn't count as a game start). Otherwise, the game will default to the steam decks resolution and you will have to do setres 1920x1080 in the console.
+You must do this BEFORE starting the game for the first time (the front end app doesn't count as a game start). Otherwise, the game will default to the steam decks resolution and you will have to set it to the correct resolution in game or in the console using setres 1920x1080.
 
 Hit properties on the game listing.
 ![image](https://user-images.githubusercontent.com/5996243/205796864-054c8ed7-795a-4c77-a7d0-a83b92a42cf7.png)
