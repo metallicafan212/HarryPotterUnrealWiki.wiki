@@ -40,14 +40,14 @@ Downloads for each game language:
 * French, https://archive.org/details/harry-potter-a-l-ecole-des-sorciers-pc-game-french
 * Spanish, https://archive.org/details/harry-potter-y-la-piedra-filosofal-spanish-windows-pc
 * Portuguese, https://archive.org/details/harry-potter-y-la-piedra-filosofal-spanish-windows-pc (contains a Portuguese version)
-* German, https://archive.org/download/harrypotter-pc-redump/HARRYPOTTER-PC-REDUMP/ (contains a German version) 
+* German, https://archive.org/details/harry-potter-a-l-ecole-des-sorciers-pc-game-french (contains a German version)
 * Italian, https://archive.org/details/harry-potter-e-la-pietra-filosofale-windows-pc-game-italian
 * Dutch, https://archive.org/details/harry-potter-en-de-steen-der-wijzen
 * Polish, https://archive.org/details/harry-potter-pol
 * Danish, https://archive.org/details/harry-potter-and-the-philosophers-stone-windows-pc-da-harry-potter-1-ps-ibm-pc-danish
-* Norwegian, https://archive.org/download/harrypotter-pc-redump/HARRYPOTTER-PC-REDUMP/ (contains a Norwegian version under "Scandinavia") 
-* Swedish, https://archive.org/download/harrypotter-pc-redump/HARRYPOTTER-PC-REDUMP/ (contains a Swedish version under "Scandinavia")
-* Finnish, https://archive.org/download/harrypotter-pc-redump/HARRYPOTTER-PC-REDUMP/ (contains a Finnish version under "Scandinavia")
+* Norwegian, https://archive.org/details/harry-potter-and-the-philosophers-stone-windows-pc-da-harry-potter-1-ps-ibm-pc-danish (contains a Norwegian version) 
+* Swedish, https://archive.org/details/harry-potter-and-the-philosophers-stone-windows-pc-da-harry-potter-1-ps-ibm-pc-danish (contains a Swedish version)
+* Finnish, https://archive.org/details/harry-potter-and-the-philosophers-stone-windows-pc-da-harry-potter-1-ps-ibm-pc-danish (contains a Finnish version)
 * Japanese, https://archive.org/details/hari-potta-to-kenja-no-ishi-pc-game-digicube-software-series-keep-case-release
 * Chinese (Simplified), https://archive.org/details/harry-potter-yu-mofashi-pc-game
 * Chinese (Traditional), https://archive.org/details/harry-potter-and-the-philosophers-stone-game-cht
@@ -83,7 +83,7 @@ Downloads for each game language:
 * French, https://archive.org/details/harry-potter-et-la-chambre-des-secrets-pc-game-french
 * Spanish, https://archive.org/details/harry-potter-y-la-camara-secreta-pc-game-spanish
 * Portuguese, https://archive.org/details/harry-potter-y-la-camara-secreta-pc-game-spanish (contains a Portuguese version)
-* German, https://archive.org/download/harrypotter-pc-redump/HARRYPOTTER-PC-REDUMP/ (contains a German version under "Europe")
+* German, https://archive.org/details/harry-potter-et-la-chambre-des-secrets-pc-game-french (contains a German version)
 * Italian, https://archive.org/details/harry-potter-e-la-camera-dei-segreti-windows-pc-game-italian
 * Dutch, https://archive.org/details/harry-potter-en-de-geheime-kamer
 * Polish, https://archive.org/details/hpcos_202105
