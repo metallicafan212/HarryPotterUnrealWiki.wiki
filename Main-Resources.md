@@ -39,7 +39,8 @@ Downloads for each game language:
 * English (US), https://archive.org/details/harry-potter-and-the-sorcerers-stone-small-box-pc-game
 * French, https://archive.org/details/harry-potter-a-l-ecole-des-sorciers-pc-game-french
 * Spanish, https://archive.org/details/harry-potter-y-la-piedra-filosofal-spanish-windows-pc
-* Portuguese, https://archive.org/details/harry-potter-y-la-piedra-filosofal-spanish-windows-pc (contains a Portuguese version)
+* Portuguese (Brazil), https://archive.org/details/Harry_Potter_e_a_Pedra_Filosofal_2001_PTBR
+* Portuguese (Portugal), https://archive.org/details/harry-potter-y-la-piedra-filosofal-spanish-windows-pc (contains a Portuguese Portugal version)
 * German, https://archive.org/details/harry-potter-a-l-ecole-des-sorciers-pc-game-french (contains a German version)
 * Italian, https://archive.org/details/harry-potter-e-la-pietra-filosofale-windows-pc-game-italian
 * Dutch, https://archive.org/details/harry-potter-en-de-steen-der-wijzen
@@ -82,7 +83,8 @@ Downloads for each game language:
 * English (US), https://archive.org/details/harry-potter-and-the-chamber-of-secrets-pc-game-north-american
 * French, https://archive.org/details/harry-potter-et-la-chambre-des-secrets-pc-game-french
 * Spanish, https://archive.org/details/harry-potter-y-la-camara-secreta-pc-game-spanish
-* Portuguese, https://archive.org/details/harry-potter-y-la-camara-secreta-pc-game-spanish (contains a Portuguese version)
+* Portuguese (Brazil), https://archive.org/details/Harry_Potter_e_a_Camara_Secreta_2002_PTBR
+* Portuguese (Portugal), https://archive.org/details/harry-potter-y-la-camara-secreta-pc-game-spanish (contains a Portuguese Portugal version)
 * German, https://archive.org/details/harry-potter-et-la-chambre-des-secrets-pc-game-french (contains a German version)
 * Italian, https://archive.org/details/harry-potter-e-la-camera-dei-segreti-windows-pc-game-italian
 * Dutch, https://archive.org/details/harry-potter-en-de-geheime-kamer
@@ -132,7 +134,8 @@ Downloads for each game language:
 * English (US), https://archive.org/details/harry-potter-and-the-prisoner-of-azkaban-windows-pc-game
 * French, https://archive.org/details/harry-potter-e-il-prigioniero-di-azkaban-windows-pc-game-italian (contains a French version)
 * Spanish, https://archive.org/details/harry-potter-y-el-prisionero-de-azkaban-pc-game-spanish
-* Portuguese, https://archive.org/details/harrypotter-prisioneiroazkaban-portugal-pc
+* Portuguese (Brazil), https://archive.org/details/Harry_Potter_e_o_Prisioneiro_de_Azkaban_2004_PT_PTBR
+* Portuguese (Portugal), https://archive.org/details/harrypotter-prisioneiroazkaban-portugal-pc
 * German, https://archive.org/details/harry-potter-e-il-prigioniero-di-azkaban-windows-pc-game-italian (contains a German version)
 * Italian, https://archive.org/details/harry-potter-e-il-prigioniero-di-azkaban-windows-pc-game-italian
 * Dutch, https://archive.org/details/harry-potter-en-de-gevangene-van-azkaban
