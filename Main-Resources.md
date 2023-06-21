@@ -125,6 +125,7 @@ Downloads for each game language:
 * The Polish AllDialog file extracted - https://drive.google.com/file/d/1vW5PTgSlQWcTrGTf8zCloBsqS9wmCSzO/view 
 * The Japanese AllDialog file extracted - https://drive.google.com/file/d/15uM7vvOr9rBoj7uHqmO5sHPVfGoVumb1/view
 * HP2 GameCube audio assets extracted by Andrew Baldwin - https://archive.org/details/harry-potter-and-the-chamber-of-secrets-hp2-cos-gamecube-audio-assets 
+* HP2 PS2 audio assets extracted by DivingDeep39 - https://archive.org/details/hp2-ps2-audio-assets
 
 ## HP3
 Resources for Harry Potter and the Prisoner of Azkaban (**UE2**).
