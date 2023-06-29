@@ -6,8 +6,11 @@ The Harry Potter Modding Discord server - https://discord.gg/th3K6Epnug
 Versions of the KW PC games that were not official releases.
 
 ### Languages
+**Greek**
+* HP1 (Pre-Patch) - https://archive.org/details/harry-potter-and-the-philosophers-stone-harry-potter-1-ibm-pc-greek
+
 **Hebrew**
-* HP1 - https://archive.org/details/harry-potter-and-the-sorcerers-stone-promotional-pc-cd-rom-hebrew-disc
+* HP1 (Pre-Patch) - https://archive.org/details/harry-potter-and-the-sorcerers-stone-promotional-pc-cd-rom-hebrew-disc
 * HP2 - https://archive.org/details/harry-potter-and-the-chamber-of-secrets-pc-game-hebrew
 
 **Russian**
@@ -17,6 +20,10 @@ Versions of the KW PC games that were not official releases.
 ### Mac
 * HP1 (English US) - https://archive.org/details/harry-potter-and-the-sorcerers-stone-masos
 * HP2 (English US) - https://archive.org/details/harry-potter-and-the-chamber-of-secrets-macos
+
+### Misc
+* HP1 Asia Pacific (Pre-Patch) - https://archive.org/details/harry-potter-and-the-philosophers-stone-ibm-pc-asia-pacific
+* HP1 South Africa (Pre-Patch) - https://archive.org/details/ea-games-classics-harry-potter-and-the-philosophers-stone-sa-south-africa-escape-from-monkey-island/
 
 ## Non-KW Games
 Other Harry Potter PC games and some non Harry Potter PC games. 
@@ -37,7 +44,7 @@ Some more mods by talented Harry Potter modders. The creators of the following m
 * Early potions map by Andrew Baldwin. From the modder, "Here is a re-creation of the first part of the HP1 dungeon level that had a Flipendo block puzzle at the end. Thanks to Omega for helping me get the puzzle to work." - https://github.com/metallicafan212/HarryPotterUnrealWiki/tree/master/HP1/Mods/Early%20Potions%20Map
 
 ### HP2
-* ASneakAdventureALPHA (formerly called NightTimeWanderingALPHA) by MaxG. An alpha version of a mod MaxG is currently working on that he made public (requires Metallicafan212's HP2 editor and engine to work) - https://drive.google.com/file/d/1UVNtasPRhhkgp_kMlghLfZFDyKETRxk1/view
+* ASneakAdventureALPHA (formerly called NightTimeWanderingALPHA) by MaxG. An alpha version of a mod MaxG is currently working on that he made public (requires Metallicafan212's HP2 editor and engine to work) - https://drive.google.com/file/d/1UVNtasPRhhkgp_kMlghLfZFDyKETRxk1/view (link is currently down)
 * Extended mod by DivingDeep39. A snippet from the modder, "Requires 'Metallicafan212's Harry Potter 2' engine/editor in order to
 work. . .This mod intends to enrich and expand the original game story and feel by introducing some revised and brand new cutscenes, a day/night-time lighting system in the two indoor hub maps, overhauled lighting in two story maps, two new characters, a few new models and textures, voice lines from different HP game versions (mainly HP2 PS1 and PS2/GameCube), a new story segment, a new custom map, and a few fixes here and there." - https://drive.google.com/drive/folders/1zO5h0y5Vwbd7kaQUFciZn5-dkpKO8U3v    
 * Improved meshes by Omega. A snippet from the modder, "This is a pack of 4 Harry models, designed for making costumes for Harry alongside a ton of general improvements to his model. It also includes a PSA file with some patched animations for clipping issues. This is designed for use in the New Editor, but I've included the original assets that I made as well (that way you also get the source quality textures). . .This is free to use however you see fit (as long as you don't do the messed up move of like, claiming you made it or something)" - https://github.com/metallicafan212/HarryPotterUnrealWiki/tree/master/HP2/Mods/Improved%20Meshes
