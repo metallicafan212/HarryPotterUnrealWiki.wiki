@@ -36,17 +36,7 @@ Resources for Harry Potter and the Philosopher's/Sorcerer's Stone (**UE1**).
 ### Games
 To play HP1 on modern Windows operating systems a crack is needed to play the game which can be downloaded from [here](https://archive.org/details/harry-potter-pc-games-no-cd-cracks). 
 
-Each language has a pre-patched and/or post-patched version.
-
-_Downloads for each pre-patched game language:_
-* English (UK), https://archive.org/details/harry-potter-and-the-philosophers-stone-windows-pc-da-harry-potter-1-ps-ibm-pc-danish (contains an English UK version)
-* Italian, https://archive.org/details/harry-potter-e-la-pietra-filosofale_202211
-* Spanish, https://archive.org/details/harry-potter-e-la-pietra-filosofale_202211 (contains a Spanish version)
-* Portuguese (Portugal), https://archive.org/details/harry-potter-e-la-pietra-filosofale_202211 (contains a Portuguese Portugal version) 
-* Danish, https://archive.org/details/harry-potter-and-the-philosophers-stone-windows-pc-da-harry-potter-1-ps-ibm-pc-danish
-* Finnish, https://archive.org/details/harry-potter-and-the-philosophers-stone-windows-pc-da-harry-potter-1-ps-ibm-pc-danish (contains a Finnish version)  
-* Norwegian, https://archive.org/details/harry-potter-and-the-philosophers-stone-windows-pc-da-harry-potter-1-ps-ibm-pc-danish (contains a Norwegian version) 
-* Swedish, https://archive.org/details/harry-potter-and-the-philosophers-stone-windows-pc-da-harry-potter-1-ps-ibm-pc-danish (contains a Swedish version)
+Each language has a post-patched and/or pre-patched version.
 
 _Downloads for each post-patched game language:_
 * English (UK), https://archive.org/details/harry-potter-and-the-philosophers-stone-windows-pc-uk-harry-potter-1-ps-ibm-pc
@@ -69,6 +59,18 @@ _Downloads for each post-patched game language:_
 * Thai, https://archive.org/details/harry-potter-and-the-philosophers-stone-ibm-pc-thai
 * Korean, https://archive.org/details/harry-potter-and-the-philosophers-stone-hp1-ps-ibm-pc-korean
 
+_Downloads for each pre-patched game language:_
+* English (UK), https://archive.org/details/harry-potter-and-the-philosophers-stone-ibm-pc-asia-pacific (contains an English UK version)
+* French - https://archive.org/details/harry-potter-and-the-philosophers-stone-ibm-pc-asia-pacific (contains a French version)
+* German - https://archive.org/details/harry-potter-and-the-philosophers-stone-ibm-pc-asia-pacific (contains a German version)
+* Italian, https://archive.org/details/harry-potter-e-la-pietra-filosofale_202211
+* Spanish, https://archive.org/details/harry-potter-e-la-pietra-filosofale_202211 (contains a Spanish version)
+* Portuguese (Portugal), https://archive.org/details/harry-potter-e-la-pietra-filosofale_202211 (contains a Portuguese Portugal version) 
+* Danish, https://archive.org/details/harry-potter-and-the-philosophers-stone-windows-pc-da-harry-potter-1-ps-ibm-pc-danish
+* Finnish, https://archive.org/details/harry-potter-and-the-philosophers-stone-windows-pc-da-harry-potter-1-ps-ibm-pc-danish (contains a Finnish version)  
+* Norwegian, https://archive.org/details/harry-potter-and-the-philosophers-stone-windows-pc-da-harry-potter-1-ps-ibm-pc-danish (contains a Norwegian version) 
+* Swedish, https://archive.org/details/harry-potter-and-the-philosophers-stone-windows-pc-da-harry-potter-1-ps-ibm-pc-danish (contains a Swedish version)
+
 ### Custom
 **Mods**
 * DirectX9 HP1 renderer by Metallicafan212 - https://archive.org/details/hp-1-ss-ibm-pc-direct-x-9-driver
@@ -84,8 +86,8 @@ _Downloads for each post-patched game language:_
 * Han's public HP1 headers, community UCC, HTK and exported HP1 UnrealScript - https://archive.org/details/old-unreal-engine-hp1-ss-pc-script-source-headers-precompiled-binaries
 
 ### Misc
-* HP1 Demo - https://archive.org/details/harry-potter-game-demos-patches-pc-mac
-* HP1 Patch Differences - https://github.com/AdamJD01/HP1PCPatchDifferences
+* HP1 PC Demo - https://archive.org/details/harry-potter-game-demos-patches-pc-mac
+* HP1 PC Patch Differences - https://github.com/AdamJD01/HP1PCPatchDifferences
 * HP1 PS1 assets extracted by OverSurge https://github.com/OverSurge/PS1-Argonaut-Assets/tree/master/Harry%20Potter%201%20PS1
 
 ## HP2
@@ -130,8 +132,8 @@ Downloads for each game language:
 
 ### Misc
 * HP2 PC prototype with assets and source code, all files are dated September 6th 2002 which predates the retail game by about 5 weeks - https://drive.google.com/file/d/1_bA0KR8XE2c93SQmwqTwkC8KHAQ2xeDZ/view
-* HP2 Demo 1 - https://archive.org/details/harry-potter-game-demos-patches-pc-mac
-* HP2 Demo 2 - https://archive.org/details/harry-potter-game-demos-patches-pc-mac
+* HP2 PC Demo 1 - https://archive.org/details/harry-potter-game-demos-patches-pc-mac
+* HP2 PC Demo 2 - https://archive.org/details/harry-potter-game-demos-patches-pc-mac
 * Public issue tracker for Metallicafan212's editor and engine - https://github.com/metallicafan212/M212-Editor-Issue-Tracker/issues
 * The English (UK) AllDialog file extracted - https://drive.google.com/file/d/1bhU96xejxYDSsGEOk3Su2_aiv77mjiwv/view 
 * The Spanish AllDialog file extracted - https://drive.google.com/file/d/1uEIqB0hH4Ia78ysuG9flMRX4NF1Pb7_y/view 
@@ -208,7 +210,6 @@ Downloads for each game language:
 ## Cool Stuff :)
 Resources for cool things.
 
-* UK boxset of the first three Harry Potter PC games - https://archive.org/details/harry-potter-collection-includes-three-complete-harry-potter-games-years-1-3-uk-boxset (link is currently down)
 * Box art variants of various Harry Potter games (mainly PC) - https://archive.org/details/harry-potter-games-box-art-release-variants-ibm-pc-macintosh
 * Conversations with KnowWonder/Amaze Entertainment developers and EA executives about the Harry Potter PC games - https://archive.org/details/talking-with-harry-potter-game-developers
 * HP2 PC design documents - https://archive.org/details/harry-potter-2-chamber-of-secrets-design-documents-amaze-entertainment-2002
