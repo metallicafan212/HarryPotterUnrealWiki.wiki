@@ -18,7 +18,7 @@ Versions of the KW PC games that were special releases.
 * HP3 - https://archive.org/details/hp3-poa-ru-softclub-ibm-pc 
 
 ### Bundle
-* HP1 (Pre-Patch) South Africa and Escape From Money Island - https://archive.org/details/ea-games-classics-harry-potter-and-the-philosophers-stone-sa-south-africa-escape-from-monkey-island/
+* HP1 (Pre-Patch) South Africa and Escape From Monkey Island - https://archive.org/details/ea-games-classics-harry-potter-and-the-philosophers-stone-sa-south-africa-escape-from-monkey-island/
 
 ### Mac
 * HP1 (English US) - https://archive.org/details/harry-potter-and-the-sorcerers-stone-masos
