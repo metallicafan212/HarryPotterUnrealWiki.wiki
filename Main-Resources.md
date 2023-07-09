@@ -88,7 +88,7 @@ _Downloads for each pre-patched game language:_
 ### Misc
 * HP1 PC Demo - https://archive.org/details/harry-potter-game-demos-patches-pc-mac
 * HP1 PC Patch Differences - https://github.com/AdamJD01/HP1PCPatchDifferences
-* HP1 PS1 assets extracted by OverSurge https://github.com/OverSurge/PS1-Argonaut-Assets/tree/master/Harry%20Potter%201%20PS1
+* HP1 PS1 assets extracted by OverSurge - https://github.com/OverSurge/PS1-Argonaut-Assets/tree/master/Harry%20Potter%201%20PS1
 
 ## HP2
 Resources for Harry Potter and the Chamber of Secrets (**UE1**).
@@ -139,6 +139,7 @@ Downloads for each game language:
 * The Spanish AllDialog file extracted - https://drive.google.com/file/d/1uEIqB0hH4Ia78ysuG9flMRX4NF1Pb7_y/view 
 * The Polish AllDialog file extracted - https://drive.google.com/file/d/1vW5PTgSlQWcTrGTf8zCloBsqS9wmCSzO/view 
 * The Japanese AllDialog file extracted - https://drive.google.com/file/d/15uM7vvOr9rBoj7uHqmO5sHPVfGoVumb1/view
+* HP2 PS1 assets extracted by OverSurge - https://github.com/OverSurge/PS1-Argonaut-Assets/tree/master/Harry%20Potter%202%20PS1 
 * HP2 GameCube audio assets extracted by Andrew Baldwin - https://archive.org/details/harry-potter-and-the-chamber-of-secrets-hp2-cos-gamecube-audio-assets 
 * HP2 PS2 audio assets extracted by DivingDeep39 - https://archive.org/details/hp2-ps2-audio-assets
 
