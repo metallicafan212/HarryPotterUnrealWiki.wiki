@@ -25,7 +25,7 @@ Resources that can be used for general Unreal Engine 1 and Unreal Engine 2 moddi
 * Fixed ActorX Import Script- A script edited by Metallicafan212 that fixes duplicate bone name animations when importing PSA files in 3ds Max (**mainly UE1**)
   https://github.com/metallicafan212/HarryPotterUnrealWiki/blob/master/General/Scripts/ActorXImporter.ms 
 * T3D Script- A T3D export and import script for 3ds Max made by the Clive Barker's Undying devs which works for most UE1 games (**mainly UE1**) 
-  https://github.com/metallicafan212/HarryPotterUnrealWiki/blob/master/General/undying_t3d_tool.zip
+  https://github.com/metallicafan212/HarryPotterUnrealWiki/blob/master/General/Tools/undying_t3d_tool.zip
 * BSP Tool- Can be used to identify and fix BSP holes (**mainly UE1**)  
   https://geocities.ws/yrex/mojunreal/BSPTool.7z
 * BeyondUnreal- A website for general UE1 and UE2 tutorials that covers the basics of mapping, UnrealScript and modeling (**UE1 and UE2**) 
