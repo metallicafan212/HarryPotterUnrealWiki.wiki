@@ -21,7 +21,7 @@ Resources that can be used for general Unreal Engine 1 and Unreal Engine 2 moddi
 * ActorX- A plugin for 3ds Max that can import PSK and PSA files as well as export the modified files (**UE1 and UE2**)   
   https://www.gildor.org/projects/unactorx
 * io_scene_psk_psa - A plugin for Blender that can import PSK and PSA files as well as export the modified files (**mainly UE1**)
-  https://github.com/DarklightGames/io_scene_psk_psa/releases/tag/5.0.1
+  https://github.com/DarklightGames/io_scene_psk_psa/releases/tag/5.0.3
 * Fixed ActorX Import Script- A script edited by Metallicafan212 that fixes duplicate bone name animations when importing PSA files in 3ds Max (**mainly UE1**)
   https://github.com/metallicafan212/HarryPotterUnrealWiki/blob/master/General/Scripts/ActorXImporter.ms 
 * T3D Script- A T3D export and import script for 3ds Max made by the Clive Barker's Undying devs which works for most UE1 games (**mainly UE1**) 
