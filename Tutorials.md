@@ -1,0 +1,19 @@
+A collection of tutorials for old Unreal Engine modding and/or Harry Potter modding.
+
+## General Tutorials
+Tutorials made for general old Unreal Engine modding.
+* BeyondUnreal- A website for general UE1 and UE2 tutorials that covers the basics of mapping, UnrealScript and modeling (**UE1 and UE2**) 
+  https://wiki.beyondunreal.com/
+* Smeer Kat Unreal Editor Tutorials- A YouTube playlist that explains how to use the Unreal Editor for UT99 but applies to most UE1 games (**mainly UE1**) 
+  https://www.youtube.com/watch?v=YAZ9Wmg4tYo&list=PLsHIUYkkz0G6CL8sBXw7D6sAEpNhw0gjE
+
+## Harry Potter Specific Tutorials
+Tutorials made specifically for old Unreal Engine Harry Potter modding.
+
+### UnrealEd
+* UnWorld's Harry Potter editor tutorials (UnWorld's editors are now mostly legacy and not supported but the videos still largely apply for Metallicafan212's editor and engine) - https://www.youtube.com/watch?v=_7u1vFg2lAE&list=PLZd0-S5kX5ONbsbFJRsuBbEgbIuFd8-1y
+* DouziSmol's HP2 editor tutorials (Uses UnWorld's HP2 editor but the videos still largely apply for Metallicafan212's editor and engine) - https://www.youtube.com/watch?v=ZxvFZWQqe4s&list=PLMBcUyobBAaIRwWuVWHACIE4ocnIUINF7 
+
+### UnrealScript
+* Harry Potter UnrealScript tutorial by AdamJD (in progress) - https://docs.google.com/document/d/1OD5BuTqYXq9Yj22QAsDo0yF2BOjHdk1uzLxOZBJEDC0
+
