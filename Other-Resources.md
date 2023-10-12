@@ -29,7 +29,7 @@ Other Harry Potter PC games and some non Harry Potter PC games.
 
 ### Harry Potter Games
 * LEGO Creator: Harry Potter (English US) - https://archive.org/details/lego-creator-harry-potter-pc-game
-* Quidditch World Cup Cracked (Japanese) - https://drive.google.com/file/d/1EeEcjdd9eI2rOet2ZEIq-BSHDBCFGT1R/view 
+* Quidditch World Cup (Japanese) - https://drive.google.com/file/d/1EeEcjdd9eI2rOet2ZEIq-BSHDBCFGT1R/view 
  
 ### Non Harry Potter Games
 * Lego Star Wars (Japanese) - https://mega.nz/file/AuBECSiT#F8l-TdVxNIgjMkws27KSPwAnLlXncjdxQOgqiBW-MQk
@@ -52,7 +52,8 @@ work. . .This mod intends to enrich and expand the original game story and feel 
 * Window brush and window frame mesh by MaxG. From the modder, "The .t3d brushes use a texture package that I did not include, however the packaged textures are actually the same. So, for example, the tall window—if you just use that tall window edge texture as the window texture, then the window brush will look as intended. The window meshes match these specific .t3d brushes vertex for vertex. Every vertex of the brushes are also on the grid. Of the small windows, the 2nd one is my personal favorite, but I included the first one, too, in case you wanted to use that as well. Feel free to use these in your levels! I'd appreciate credit if you do end up using them." - https://github.com/metallicafan212/HarryPotterUnrealWiki/tree/master/HP2/Mods/Window%20Brush%20and%20Window%20Frame%20Mesh
 
 ### Other 
-* QWC restored developer console mod by Spectral. From the modder, "Developer Console restoration project for Harry Potter: Quidditch World Cup" - https://github.com/SpectralPlatypus/QWC-Console
+* Quidditch World Cup restored developer console mod by Spectral. From the modder, "Developer Console restoration project for Harry Potter: Quidditch World Cup" - https://github.com/SpectralPlatypus/QWC-Console
+* Quidditch World Cup quidditch archive tool by Spectral - https://github.com/SpectralPlatypus/QuidditchArchiveTool
 
 
 ## More General Resources
@@ -61,14 +62,6 @@ Some more resources for general Unreal Engine modding.
 * OpenAL EAX Extension - Can be used to emulate EAX without hardware support by converting it to EFX (**mainly UE2**) https://github.com/bibendovsky/eaxefx
 * UnDrew's UPackageRenameTool - A tool that helps rename package references in other Unreal packages. Was made for UE3 but also works for the earlier Unreal Engines (**UE1 and UE2**) https://github.com/Un-Drew/UPackageRenameTool
 * RADTools 2003 - A bunch of tools for making Bink audio/videos. These tools can also analyse Bink files and convert Bink to a different format (**mainly UE2**) https://archive.org/details/radtools-1.5y-2003
-
-
-## More Harry Potter Specific Resources
-Some more resources for Harry Potter modding.
-
-* UnWorld's Harry Potter editor tutorials (UnWorld's editors are now mostly legacy and not supported but the videos still largely apply for Metallicafan212's editor and engine) - https://www.youtube.com/watch?v=_7u1vFg2lAE&list=PLZd0-S5kX5ONbsbFJRsuBbEgbIuFd8-1y
-* DouziSmol's HP2 editor tutorials (Uses UnWorld's HP2 editor but the videos still largely apply for Metallicafan212's editor and engine) - https://www.youtube.com/watch?v=ZxvFZWQqe4s&list=PLMBcUyobBAaIRwWuVWHACIE4ocnIUINF7 
-* Spectral's QWC QuidditchArchiveTool - https://github.com/SpectralPlatypus/QuidditchArchiveTool
 
 ## More Cool Stuff :)
 Some more resources for cool things.
