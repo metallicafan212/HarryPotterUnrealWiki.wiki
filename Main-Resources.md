@@ -125,7 +125,7 @@ Downloads for each game language:
 
 **Tools**
 * Decompiled and working retail UnrealScript of stripped KW packages by AdamJD and Metallicafan212 (needs Metallicafan212's engine to compile them) https://github.com/metallicafan212/HP2UScriptDecompile
-* Stock compatible UCC and HGame edited by AdamJD (not supported) - https://archive.org/details/harry-potter-2-cos-ibm-pc-game-stock-compatible-ucc-hgame
+* Retail stock compatible KW packages and UnrealScript compiling by AdamJD - https://drive.google.com/drive/folders/1Rb3CLTYrV4SqR3yAZ8D0i9NpLAr9rYsD
 * TGA file viewer for Windows Explorer, can also be used to import TGA files into Metallicafan212's editor - https://github.com/metallicafan212/HarryPotterUnrealWiki/blob/master/HP2/Tools/PnmWicImageCodecSetup.msi
 
 ### Misc
