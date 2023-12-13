@@ -87,6 +87,7 @@ _Downloads for each pre-patched game language:_
 * HP1 PC Demo - https://archive.org/details/harry-potter-game-demos-patches-pc-mac
 * HP1 PC Patch Differences - https://github.com/AdamJD01/HP1PCPatchDifferences
 * HP1 PS1 assets extracted by OverSurge - https://github.com/OverSurge/PS1-Argonaut-Assets/tree/master/Harry%20Potter%201%20PS1
+* All publicly released versions of the improved movement and camera mod - https://archive.org/details/hp1-movement-mod-versions
 
 ## HP2
 Resources for Harry Potter and the Chamber of Secrets (**UE1**).
