@@ -51,6 +51,7 @@ _Downloads for each post-patched game language:_
 * Danish, https://archive.org/details/harry-potter-ja-viisasten-kivi-harry-potter-philosophers-stone-pc-game-finnish (contains a Danish version)  
 * Norwegian, https://archive.org/details/harry-potter-ja-viisasten-kivi-harry-potter-philosophers-stone-pc-game-finnish (contains a Norwegian version)  
 * Swedish, https://archive.org/details/harry-potter-ja-viisasten-kivi-harry-potter-philosophers-stone-pc-game-finnish (contains a Swedish version)  
+* Czech, https://archive.org/details/harry-potter-and-the-philosophers-stone-pc-hp1-ps-ibm-pc-czech 
 * Japanese, https://archive.org/details/hari-potta-to-kenja-no-ishi-pc-game-digicube-software-series-keep-case-release
 * Chinese (Simplified), https://archive.org/details/harry-potter-yu-mofashi-pc-game
 * Chinese (Traditional), https://archive.org/details/harry-potter-and-the-philosophers-stone-game-cht
