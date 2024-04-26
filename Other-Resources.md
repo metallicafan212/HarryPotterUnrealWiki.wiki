@@ -7,7 +7,7 @@ Versions of the KW PC games that were special releases.
 
 ### Languages
 **Greek**
-* HP1 (Pre-Patch) - https://archive.org/details/harry-potter-and-the-philosophers-stone-harry-potter-1-ibm-pc-greek
+* HP1 (Pre-Patch) - ~~https://archive.org/details/harry-potter-and-the-philosophers-stone-harry-potter-1-ibm-pc-greek~~ (dead link)
 
 **Hebrew**
 * HP1 (Pre-Patch) - https://archive.org/details/harry-potter-and-the-sorcerers-stone-promotional-pc-cd-rom-hebrew-disc
