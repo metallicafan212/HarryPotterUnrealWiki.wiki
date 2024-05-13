@@ -6,16 +6,16 @@ The Harry Potter Modding Discord server - https://discord.gg/th3K6Epnug
 Versions of the KW PC games that were special releases.
 
 ### Languages
-**Greek**
-* HP1 (Pre-Patch) - ~~https://archive.org/details/harry-potter-and-the-philosophers-stone-harry-potter-1-ibm-pc-greek~~ (dead link)
-
 **Hebrew**
 * HP1 (Pre-Patch) - https://archive.org/details/harry-potter-and-the-sorcerers-stone-promotional-pc-cd-rom-hebrew-disc
 * HP2 - https://archive.org/details/harry-potter-and-the-chamber-of-secrets-pc-game-hebrew
 
 **Russian**
 * HP2 - https://archive.org/details/hp2-cos-ru-softclub-ibm-pc
-* HP3 - https://archive.org/details/hp3-poa-ru-softclub-ibm-pc 
+* HP3 - https://archive.org/details/hp3-poa-ru-softclub-ibm-pc
+
+**Turkish**
+* HP1 (Pre-Patch) - https://archive.org/details/harry-potter-and-the-philosophers-stone-hp1-ps-ibm-pc-turkish 
 
 ### Bundle
 * HP1 (Pre-Patch) South Africa and Escape From Monkey Island - https://archive.org/details/ea-games-classics-harry-potter-and-the-philosophers-stone-sa-south-africa-escape-from-monkey-island/
