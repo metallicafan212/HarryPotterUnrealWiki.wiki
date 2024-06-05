@@ -187,6 +187,7 @@ Downloads for each game language:
 * English (US), https://archive.org/details/Disneys_Brother_Bear_Disney_2003
 * Spanish, https://archive.org/details/BrotherBearSpain 
 * Polish, https://archive.org/details/brother-bear-pl-moj-brat-niedzwiedz-pl.w 
+* Swedish - https://archive.org/details/brother-bear-pc-game-swe
 
 **Shrek 2**
 * English (UK), https://archive.org/details/shrek-2-pc-uk
