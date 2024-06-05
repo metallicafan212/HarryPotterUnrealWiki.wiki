@@ -11,6 +11,7 @@ Versions of the KW PC games that were special releases.
 * HP2 - https://archive.org/details/harry-potter-and-the-chamber-of-secrets-pc-game-hebrew
 
 **Russian**
+* HP1 - https://archive.org/details/harry-potter-and-the-philosophers-stone-ibm-pc-russian-unofficial
 * HP2 - https://archive.org/details/hp2-cos-ru-softclub-ibm-pc
 * HP3 - https://archive.org/details/hp3-poa-ru-softclub-ibm-pc
 
