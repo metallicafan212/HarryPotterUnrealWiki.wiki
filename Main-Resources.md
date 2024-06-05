@@ -45,7 +45,7 @@ _Downloads for each post-patched game language:_
 * Portuguese (Portugal), https://archive.org/details/harry-potter-y-la-piedra-filosofal-spanish-windows-pc (contains a Portuguese Portugal version)
 * German, https://archive.org/details/harry-potter-a-l-ecole-des-sorciers-pc-game-french (contains a German version)
 * Italian, https://archive.org/details/harry-potter-e-la-pietra-filosofale-windows-pc-game-italian
-* Dutch, https://archive.org/details/harry-potter-en-de-steen-der-wijzen
+* Dutch, https://archive.org/details/harry-potter-and-en-de-steen-der-wijzen-hp1-ps-ibm-pc-dutch
 * Polish, https://archive.org/details/harry-potter-pol
 * Finnish, https://archive.org/details/harry-potter-ja-viisasten-kivi-harry-potter-philosophers-stone-pc-game-finnish
 * Danish, https://archive.org/details/harry-potter-ja-viisasten-kivi-harry-potter-philosophers-stone-pc-game-finnish (contains a Danish version)  
