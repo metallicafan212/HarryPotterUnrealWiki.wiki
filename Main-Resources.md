@@ -192,10 +192,13 @@ Downloads for each game language:
 **Shrek 2**
 * English (UK), https://archive.org/details/shrek-2-pc-uk
 * English (US), https://archive.org/details/shrek2thegamepc
+* Spanish, https://archive.org/details/Shrek2Spain
+* Italian, https://archive.org/details/shrek2ita
 
 **Shark Tale**
 * English (UK), https://archive.org/details/shark-tale-pc-uk
 * English (US), https://archive.org/details/shark-tale/
+* Korean, https://archive.org/details/shark-tale-korea
 
 **Lemony Snicket's A Series of Unfortunate Events**
 * English (UK), https://archive.org/details/lemony-snicket-pc-uk
