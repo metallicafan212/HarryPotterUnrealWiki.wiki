@@ -170,7 +170,8 @@ Downloads for each game language:
 **Mods**
 
 **Editors**
-* UnWorld's HP3 editor (not supported) - https://drive.google.com/file/d/13dEQGu0s5jW14Xh6BYDI1cDQ5baeFG6h/view  
+* AdamJD HP3 editor (not supported) - https://drive.google.com/drive/folders/1VubOytENPMvMmlwItG4AtboBhV1HQywk
+* UnWorld's HP3 editor (legacy and not supported) - https://drive.google.com/file/d/13dEQGu0s5jW14Xh6BYDI1cDQ5baeFG6h/view  
 
 **Tools**
 
@@ -208,6 +209,9 @@ Downloads for each game language:
 **Mods**
 
 **Editors**
+* AdamJD Lemony Sncket Editor (not supported) - https://drive.google.com/drive/folders/1U-4flVteehnvZwlXXFwBgp1nS9lqFiSY
+* AdamJD Shark Tale Editor (not supported) - https://drive.google.com/drive/folders/1qQ2cwW2Z4dLhbqxeCMnSbC3Ihd225LyJ
+* AdamJD Shrek 2 Editor (not supported) - https://drive.google.com/drive/folders/1OgDzTL2QCmSpRfsgAHyap0JCmuWlupJc
 
 **Tools**
 
