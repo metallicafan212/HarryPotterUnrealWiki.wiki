@@ -85,6 +85,7 @@ _Downloads for each pre-patched game language:_
 * Han's public HP1 headers, community UCC, HTK and exported HP1 UnrealScript - https://archive.org/details/old-unreal-engine-hp1-ss-pc-script-source-headers-precompiled-binaries
 
 ### Misc
+* HP1 Theatrical Style Guide - https://archive.org/details/harry-potter-sorcerers-stone-theatrical-style-guide-cdrom-set
 * HP1 PC Demo - https://archive.org/details/harry-potter-game-demos-patches-pc-mac
 * HP1 PC Patch Differences - https://github.com/AdamJD01/HP1PCPatchDifferences
 * HP1 PS1 assets extracted by OverSurge - https://github.com/OverSurge/PS1-Argonaut-Assets/tree/master/Harry%20Potter%201%20PS1
