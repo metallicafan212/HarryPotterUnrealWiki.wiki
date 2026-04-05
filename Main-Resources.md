@@ -209,9 +209,9 @@ Downloads for each game language:
 **Mods**
 
 **Editors**
-* AdamJD Lemony Sncket Editor (not supported) - https://drive.google.com/drive/folders/1U-4flVteehnvZwlXXFwBgp1nS9lqFiSY
-* AdamJD Shark Tale Editor (not supported) - https://drive.google.com/drive/folders/1qQ2cwW2Z4dLhbqxeCMnSbC3Ihd225LyJ
-* AdamJD Shrek 2 Editor (not supported) - https://drive.google.com/drive/folders/1OgDzTL2QCmSpRfsgAHyap0JCmuWlupJc
+* AdamJD Shrek 2 editor (not supported) - https://drive.google.com/drive/folders/1OgDzTL2QCmSpRfsgAHyap0JCmuWlupJc
+* AdamJD Shark Tale editor (not supported) - https://drive.google.com/drive/folders/1qQ2cwW2Z4dLhbqxeCMnSbC3Ihd225LyJ
+* AdamJD Lemony Snicket's A Series of Unfortunate Events editor (not supported) - https://drive.google.com/drive/folders/1U-4flVteehnvZwlXXFwBgp1nS9lqFiSY
 
 **Tools**
 
